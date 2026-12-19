@@ -1,0 +1,2368 @@
+{
+  "schema": 1,
+  "name": "MetaWAF fingerprint database",
+  "version": "1.0.0",
+  "updated": "2026-12-19",
+  "match": "All patterns are matched case-insensitively as literal substrings against: server -> Server header; header_names -> presence of that response header; header_values -> [name, substring] in that header's value; cookies -> any Set-Cookie value; body -> response body; status -> block status code. Header/cookie/server hits are high confidence, body-only hits are medium.",
+  "source": "Grounded in the public wafw00f / Awesome-WAF detection corpus, cross-checked and corrected.",
+  "count": 150,
+  "wafs": [
+    {
+      "name": "360 Web Application Firewall",
+      "vendor": "Qihoo 360",
+      "type": "waf",
+      "server": [
+        "qianxin-waf"
+      ],
+      "header_names": [
+        "X-Powered-By-360WZB",
+        "WZWS-Ray"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "wzws-waf-cgi/",
+        "wangshan.360.cn"
+      ],
+      "status": [
+        493
+      ]
+    },
+    {
+      "name": "aeSecure",
+      "vendor": "aeSecure",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "aeSecure-code"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "aesecure_denied.png"
+      ],
+      "status": []
+    },
+    {
+      "name": "Airlock",
+      "vendor": "Phion/Ergon",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "AL-SESS",
+        "AL_SESS",
+        "AL-LB"
+      ],
+      "body": [
+        "server detected a syntax error in your request",
+        "check your request and all parameters"
+      ],
+      "status": []
+    },
+    {
+      "name": "AlertLogic",
+      "vendor": "Alert Logic",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the page you are looking for cannot be found",
+        "has either been removed, renamed or temporarily unavailable"
+      ],
+      "status": []
+    },
+    {
+      "name": "Aliyundun",
+      "vendor": "Alibaba Cloud",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "errors.aliyun.com"
+      ],
+      "status": [
+        405
+      ]
+    },
+    {
+      "name": "Anquanbao",
+      "vendor": "Anquanbao",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Powered-by-Anquanbao"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "/aqb_cc/error/",
+        "hidden_intercept_time"
+      ],
+      "status": [
+        405
+      ]
+    },
+    {
+      "name": "Anyu",
+      "vendor": "Anyu",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "WZWS-RAY"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "your access has been intercepted by anyu",
+        "anyu- the green channel"
+      ],
+      "status": []
+    },
+    {
+      "name": "Approach",
+      "vendor": "Approach",
+      "type": "waf",
+      "server": [
+        "Approach"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "approach web application firewall",
+        "approach infrastructure team"
+      ],
+      "status": []
+    },
+    {
+      "name": "Armor Defense",
+      "vendor": "Armor",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "this request has been blocked by website protection from armor",
+        "create an armor support ticket"
+      ],
+      "status": []
+    },
+    {
+      "name": "ArvanCloud",
+      "vendor": "ArvanCloud",
+      "type": "waf",
+      "server": [
+        "ArvanCloud"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "ASPA Firewall",
+      "vendor": "ASPA",
+      "type": "waf",
+      "server": [
+        "ASPA-WAF"
+      ],
+      "header_names": [
+        "ASPA-Cache-Status"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "ASP.NET Generic",
+      "vendor": "Microsoft",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-ASPNET-Version"
+      ],
+      "header_values": [
+        [
+          "X-Powered-By",
+          "ASP.NET"
+        ]
+      ],
+      "cookies": [],
+      "body": [
+        "this generic 403 error means that the authenticated user is not authorized",
+        "error code 0x00000000"
+      ],
+      "status": []
+    },
+    {
+      "name": "Astra",
+      "vendor": "Astra / Czar Securities",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "cz_astra_csrf_cookie"
+      ],
+      "body": [
+        "sorry, this is not allowed",
+        "getastra.com/assets/images"
+      ],
+      "status": []
+    },
+    {
+      "name": "AWS ELB / WAF",
+      "vendor": "Amazon Web Services",
+      "type": "waf",
+      "server": [
+        "awselb/2.0"
+      ],
+      "header_names": [
+        "X-AMZ-ID",
+        "X-AMZ-REQUEST-ID",
+        "x-amzn-RequestId"
+      ],
+      "header_values": [],
+      "cookies": [
+        "AWSALB",
+        "aws-waf-token"
+      ],
+      "body": [
+        "the request could not be satisfied"
+      ],
+      "status": []
+    },
+    {
+      "name": "Baidu Yunjiasu",
+      "vendor": "Baidu",
+      "type": "waf",
+      "server": [
+        "Yunjiasu-nginx",
+        "Yunjiasu"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Barikode",
+      "vendor": "Ethic Ninja",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "barikode",
+        "forbidden access"
+      ],
+      "status": []
+    },
+    {
+      "name": "Barracuda",
+      "vendor": "Barracuda Networks",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "barracuda_"
+      ],
+      "header_values": [],
+      "cookies": [
+        "barra_counter_session",
+        "BNI__BARRACUDA",
+        "BNI_persistence"
+      ],
+      "body": [
+        "you have been blocked",
+        "you are unable to access this website"
+      ],
+      "status": []
+    },
+    {
+      "name": "Bekchy",
+      "vendor": "Bekchy",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "Bekchy - Access Denied"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "bekchy.com/report"
+      ],
+      "status": []
+    },
+    {
+      "name": "BinarySec",
+      "vendor": "BinarySec",
+      "type": "waf",
+      "server": [
+        "BinarySec"
+      ],
+      "header_names": [
+        "X-BinarySec-Via",
+        "X-BinarySec-NoCache"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "BitNinja",
+      "vendor": "BitNinja",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "security check by bitninja",
+        "your ip will be removed from bitninja",
+        "visitor anti-robot validation"
+      ],
+      "status": []
+    },
+    {
+      "name": "F5 BIG-IP ASM",
+      "vendor": "F5 Networks",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-WA-Info",
+        "X-Cnection"
+      ],
+      "header_values": [],
+      "cookies": [
+        "BIGipServer",
+        "TS"
+      ],
+      "body": [
+        "the requested url was rejected",
+        "please consult with your administrator",
+        "support id is"
+      ],
+      "status": []
+    },
+    {
+      "name": "BlockDos",
+      "vendor": "BlockDos",
+      "type": "waf",
+      "server": [
+        "BlockDos.net"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Bluedon IST",
+      "vendor": "Bluedon",
+      "type": "waf",
+      "server": [
+        "BDWAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "bluedon web application firewall"
+      ],
+      "status": []
+    },
+    {
+      "name": "BulletProof Security Pro",
+      "vendor": "AITpro",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "bpsmessage",
+        "click your browser's back button"
+      ],
+      "status": []
+    },
+    {
+      "name": "CdnNs Application Gateway",
+      "vendor": "CdnNs",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "cdnnswaf application gateway"
+      ],
+      "status": []
+    },
+    {
+      "name": "Cerber (WordPress)",
+      "vendor": "WP Cerber",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "we're sorry, you are not allowed to proceed",
+        "your request looks suspicious or similar to automated requests from spam posting software"
+      ],
+      "status": []
+    },
+    {
+      "name": "Chaitin Safeline",
+      "vendor": "Chaitin Tech",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "event_id"
+      ],
+      "status": []
+    },
+    {
+      "name": "ChinaCache",
+      "vendor": "ChinaCache",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "Powered-by-ChinaCache"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Cisco ACE XML Gateway",
+      "vendor": "Cisco",
+      "type": "waf",
+      "server": [
+        "ACE XML Gateway"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Cloudbric",
+      "vendor": "Cloudbric",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "malicious code detected",
+        "your request was blocked by cloudbric",
+        "cloudbric.zendesk.com"
+      ],
+      "status": []
+    },
+    {
+      "name": "Cloudflare",
+      "vendor": "Cloudflare Inc.",
+      "type": "waf",
+      "server": [
+        "cloudflare"
+      ],
+      "header_names": [
+        "cf-ray",
+        "cf-cache-status"
+      ],
+      "header_values": [],
+      "cookies": [
+        "__cfuid=",
+        "__cfduid=",
+        "__cf_bm=",
+        "cf_clearance="
+      ],
+      "body": [
+        "attention required!",
+        "cloudflare ray id",
+        "ddos protection by cloudflare",
+        "cloudflare_error_500s_box"
+      ],
+      "status": [
+        403,
+        503
+      ]
+    },
+    {
+      "name": "CloudfloorDNS",
+      "vendor": "CloudfloorDNS",
+      "type": "waf",
+      "server": [
+        "CloudfloorDNS WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "cloudfloordns - web application firewall error"
+      ],
+      "status": []
+    },
+    {
+      "name": "Amazon CloudFront",
+      "vendor": "Amazon Web Services",
+      "type": "waf",
+      "server": [
+        "cloudfront"
+      ],
+      "header_names": [
+        "X-Amz-Cf-Id",
+        "X-Amz-Cf-Pop"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "generated by cloudfront"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "Comodo cWatch",
+      "vendor": "Comodo",
+      "type": "waf",
+      "server": [
+        "Protected by COMODO WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Corvus AWPG",
+      "vendor": "Corvus",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Corvus-Challenge"
+      ],
+      "header_values": [],
+      "cookies": [
+        "__corvus_ch",
+        "corvus_q_",
+        "corvus_a_"
+      ],
+      "body": [
+        "this request was blocked by the site's security rules",
+        "protected by corvus awpg"
+      ],
+      "status": [
+        403,
+        429
+      ]
+    },
+    {
+      "name": "CrawlProtect",
+      "vendor": "Jean-Denis Brun",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "crawlprotect"
+      ],
+      "body": [
+        "crawlprotect",
+        "this site is protected by crawlprotect"
+      ],
+      "status": []
+    },
+    {
+      "name": "Deny-All",
+      "vendor": "Rohde & Schwarz",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "sessioncookie"
+      ],
+      "body": [
+        "condition intercepted"
+      ],
+      "status": []
+    },
+    {
+      "name": "Distil Web Protection",
+      "vendor": "Distil Networks",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Distil-CS"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "pardon our interruption",
+        "something about your browser made us think that you are a bot"
+      ],
+      "status": []
+    },
+    {
+      "name": "DoSArrest Internet Security",
+      "vendor": "DOSarrest",
+      "type": "waf",
+      "server": [
+        "DOSarrest"
+      ],
+      "header_names": [
+        "X-DIS-Request-ID"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "dotDefender",
+      "vendor": "Applicure",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-dotDefender-denied"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "dotdefender blocked your request"
+      ],
+      "status": []
+    },
+    {
+      "name": "DynamicWeb Injection Check",
+      "vendor": "DynamicWeb",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-403-Status-By",
+          "dw-inj-check"
+        ]
+      ],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "e3Learning Security",
+      "vendor": "e3Learning",
+      "type": "waf",
+      "server": [
+        "e3Learning_WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "EdgeCast",
+      "vendor": "Verizon / Edgio",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "please contact the site administrator, and provide the following reference id",
+        "edgecast web application firewall"
+      ],
+      "status": [
+        400
+      ]
+    },
+    {
+      "name": "Eisoo Cloud Firewall",
+      "vendor": "Eisoo",
+      "type": "waf",
+      "server": [
+        "EisooWAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "/eisoo-firewall-block.css",
+        "eisoo inc"
+      ],
+      "status": []
+    },
+    {
+      "name": "Expression Engine",
+      "vendor": "EllisLab",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "invalid uri",
+        "invalid get request",
+        "invalid data"
+      ],
+      "status": []
+    },
+    {
+      "name": "F5 ASM",
+      "vendor": "F5 Networks",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the requested url was rejected. please consult with your administrator"
+      ],
+      "status": []
+    },
+    {
+      "name": "FortiWeb",
+      "vendor": "Fortinet",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "FORTIWAFSID="
+      ],
+      "body": [
+        ".fgd_icon",
+        "server unavailable!",
+        "please visit later"
+      ],
+      "status": []
+    },
+    {
+      "name": "GoDaddy Website Firewall",
+      "vendor": "GoDaddy",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "access denied - godaddy website firewall"
+      ],
+      "status": []
+    },
+    {
+      "name": "Grey Wizard",
+      "vendor": "Grey Wizard",
+      "type": "waf",
+      "server": [
+        "greywizard"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "grey wizard",
+        "we've detected attempted attack"
+      ],
+      "status": []
+    },
+    {
+      "name": "Huawei Cloud Firewall",
+      "vendor": "Huawei",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "account.hwclouds.com",
+        "hws_security"
+      ],
+      "status": []
+    },
+    {
+      "name": "HyperGuard",
+      "vendor": "art of defence",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "ODSESSION="
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "IBM DataPower",
+      "vendor": "IBM",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Backside-Transport"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Imperva Incapsula",
+      "vendor": "Imperva / Thales",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Iinfo"
+      ],
+      "header_values": [],
+      "cookies": [
+        "incap_ses",
+        "visid_incap"
+      ],
+      "body": [
+        "powered by incapsula",
+        "incapsula incident id",
+        "_incapsula_resource",
+        "subject=waf block page"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "Imunify360",
+      "vendor": "CloudLinux",
+      "type": "waf",
+      "server": [
+        "imunify360-webshield"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "powered by imunify360",
+        "protected by imunify360"
+      ],
+      "status": []
+    },
+    {
+      "name": "IndusGuard",
+      "vendor": "Indusface",
+      "type": "waf",
+      "server": [
+        "IF_WAF"
+      ],
+      "header_names": [
+        "X-Version"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "further investigation and remediation"
+      ],
+      "status": []
+    },
+    {
+      "name": "Ingrest Shield",
+      "vendor": "Ingrest",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Ingrest-Pow"
+      ],
+      "header_values": [],
+      "cookies": [
+        "ingrest_pow",
+        "__Host-ingrest_pow"
+      ],
+      "body": [
+        "checking your browser",
+        "access denied"
+      ],
+      "status": [
+        403,
+        429,
+        444
+      ]
+    },
+    {
+      "name": "Instart DX",
+      "vendor": "Instart",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Instart-Request-ID",
+        "X-Instart-WL",
+        "X-Instart-Cache"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the requested url was rejected. please consult with your administrator"
+      ],
+      "status": []
+    },
+    {
+      "name": "ISA Server",
+      "vendor": "Microsoft",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the isa server denied the specified uniform resource locator",
+        "contact the server administrator"
+      ],
+      "status": []
+    },
+    {
+      "name": "Janusec Application Gateway",
+      "vendor": "Janusec",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "janusec",
+        "janusec application gateway"
+      ],
+      "status": []
+    },
+    {
+      "name": "Jiasule",
+      "vendor": "Jiasule",
+      "type": "waf",
+      "server": [
+        "jiasule-WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "__jsluid=",
+        "jsl_tracking"
+      ],
+      "body": [
+        "static.jiasule.com",
+        "notice-jiasule"
+      ],
+      "status": []
+    },
+    {
+      "name": "KeyCDN",
+      "vendor": "KeyCDN",
+      "type": "waf",
+      "server": [
+        "KeyCDN"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "KnownSec",
+      "vendor": "KnownSec",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "ks-waf-error.png"
+      ],
+      "status": []
+    },
+    {
+      "name": "KONA Site Defender",
+      "vendor": "Akamai",
+      "type": "waf",
+      "server": [
+        "AkamaiGHost"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "LiteSpeed",
+      "vendor": "LiteSpeed Technologies",
+      "type": "waf",
+      "server": [
+        "LiteSpeed"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "proudly powered by litespeed web server",
+        "litespeedtech.com/error-page",
+        "access to resource on this server is denied"
+      ],
+      "status": []
+    },
+    {
+      "name": "Malcare",
+      "vendor": "Malcare",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "blocked because of malicious activities",
+        "firewall powered by malcare"
+      ],
+      "status": []
+    },
+    {
+      "name": "MissionControl Application Shield",
+      "vendor": "Mission Control",
+      "type": "waf",
+      "server": [
+        "Mission Control Application Shield"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "ModSecurity",
+      "vendor": "Trustwave SpiderLabs",
+      "type": "waf",
+      "server": [
+        "Mod_Security",
+        "NYOB"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "this error was generated by mod_security",
+        "one or more things in your request were suspicious",
+        "rules of the mod_security module",
+        "modsecurity action"
+      ],
+      "status": [
+        403,
+        406
+      ]
+    },
+    {
+      "name": "NAXSI",
+      "vendor": "NBS System",
+      "type": "waf",
+      "server": [
+        "naxsi/waf"
+      ],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-Data-Origin",
+          "naxsi"
+        ]
+      ],
+      "cookies": [],
+      "body": [
+        "this request has been blocked by naxsi",
+        "naxsi blocked information"
+      ],
+      "status": []
+    },
+    {
+      "name": "Nemesida",
+      "vendor": "PentestIt",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "suspicious activity detected. access to the site is blocked",
+        "nwaf@"
+      ],
+      "status": []
+    },
+    {
+      "name": "NetContinuum",
+      "vendor": "NetContinuum / Barracuda",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "NCI__SessionId="
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Citrix NetScaler AppFirewall",
+      "vendor": "Citrix",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "nnCoection",
+        "nncoection"
+      ],
+      "header_values": [],
+      "cookies": [
+        "ns_af=",
+        "citrix_ns_id",
+        "NSC_"
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "NevisProxy",
+      "vendor": "AdNovum",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "Navajo"
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "NewDefend",
+      "vendor": "NewDefend",
+      "type": "waf",
+      "server": [
+        "NewDefend"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "newdefend.com/feedback/misinformation/",
+        "/nd_block/"
+      ],
+      "status": []
+    },
+    {
+      "name": "Nexusguard",
+      "vendor": "Nexusguard",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "speresources.nexusguard.com/wafpage/"
+      ],
+      "status": []
+    },
+    {
+      "name": "NinjaFirewall",
+      "vendor": "NinTechNet",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "ninjafirewall: 403 forbidden",
+        "for security reasons, it was blocked and logged"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "NSFocus",
+      "vendor": "NSFOCUS",
+      "type": "waf",
+      "server": [
+        "NSFocus"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "NullDDoS",
+      "vendor": "NullDDoS",
+      "type": "waf",
+      "server": [
+        "NullDDoS System"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "onMessage Shield",
+      "vendor": "Blackbaud",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-Engine",
+          "onMessage Shield"
+        ]
+      ],
+      "cookies": [],
+      "body": [
+        "this site is protected by an enhanced security system",
+        "blackbaud"
+      ],
+      "status": []
+    },
+    {
+      "name": "OpenResty Lua WAF",
+      "vendor": "OpenResty",
+      "type": "waf",
+      "server": [
+        "openresty"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "openresty"
+      ],
+      "status": [
+        406
+      ]
+    },
+    {
+      "name": "Palo Alto Networks",
+      "vendor": "Palo Alto Networks",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "virus/spyware download blocked",
+        "palo alto next generation security platform"
+      ],
+      "status": []
+    },
+    {
+      "name": "PentaWAF",
+      "vendor": "Global Network Services",
+      "type": "waf",
+      "server": [
+        "PentaWAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "pentawaf"
+      ],
+      "status": []
+    },
+    {
+      "name": "PerimeterX",
+      "vendor": "PerimeterX / HUMAN",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "perimeterx.com/whywasiblocked"
+      ],
+      "status": []
+    },
+    {
+      "name": "pkSecurity IDS",
+      "vendor": "pkSecurity",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "pksecuritymodule: security.alert",
+        "a safety critical request was discovered and blocked"
+      ],
+      "status": []
+    },
+    {
+      "name": "Positive Technologies AF",
+      "vendor": "Positive Technologies",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "forbidden",
+        "request id:"
+      ],
+      "status": []
+    },
+    {
+      "name": "PowerCDN",
+      "vendor": "PowerCDN",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-CDN"
+      ],
+      "header_values": [
+        [
+          "X-CDN",
+          "PowerCDN"
+        ],
+        [
+          "Via",
+          "powercdn.com"
+        ]
+      ],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Profense",
+      "vendor": "Armorlogic",
+      "type": "waf",
+      "server": [
+        "Profense"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "PLBSID="
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Proventia",
+      "vendor": "IBM",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "request does not match proventia rules"
+      ],
+      "status": []
+    },
+    {
+      "name": "Puhui",
+      "vendor": "Puhui",
+      "type": "waf",
+      "server": [
+        "PuhuiWAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Qiniu CDN",
+      "vendor": "Qiniu",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Qiniu-CDN"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Radware AppWall",
+      "vendor": "Radware",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-SL-CompState"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "unauthorized activity has been detected",
+        "case number",
+        "unauthorized request blocked"
+      ],
+      "status": []
+    },
+    {
+      "name": "Reblaze",
+      "vendor": "Reblaze",
+      "type": "waf",
+      "server": [
+        "Reblaze Secure Web Gateway"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "rbzid="
+      ],
+      "body": [
+        "access denied (403)",
+        "current session has been terminated"
+      ],
+      "status": []
+    },
+    {
+      "name": "ASP.NET RequestValidationMode",
+      "vendor": "Microsoft",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "asp.net has detected data in the request that is potentially dangerous",
+        "request validation has detected a potentially dangerous client input value",
+        "httprequestvalidationexception"
+      ],
+      "status": [
+        500
+      ]
+    },
+    {
+      "name": "RSFirewall",
+      "vendor": "RSJoomla!",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "com_rsfirewall_403_forbidden",
+        "com_rsfirewall_event"
+      ],
+      "status": []
+    },
+    {
+      "name": "Sabre Firewall",
+      "vendor": "Sabre",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "dxsupport@sabre.com",
+        "your request has been blocked"
+      ],
+      "status": [
+        500
+      ]
+    },
+    {
+      "name": "Safe3 Web Firewall",
+      "vendor": "Safe3",
+      "type": "waf",
+      "server": [
+        "Safe3 Web Firewall"
+      ],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-Powered-By",
+          "Safe3WAF"
+        ]
+      ],
+      "cookies": [],
+      "body": [
+        "safe3waf"
+      ],
+      "status": []
+    },
+    {
+      "name": "Safedog",
+      "vendor": "SafeDog",
+      "type": "waf",
+      "server": [
+        "WAF/2.0",
+        "safedog"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "safedog-flow-item="
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "SecKing",
+      "vendor": "SecKing",
+      "type": "waf",
+      "server": [
+        "SECKINGWAF",
+        "SECKING"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "SecuPress",
+      "vendor": "SecuPress",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "secupress",
+        "block id: bad url contents"
+      ],
+      "status": [
+        503
+      ]
+    },
+    {
+      "name": "Secure Entry",
+      "vendor": "United Security Providers",
+      "type": "waf",
+      "server": [
+        "Secure Entry Server"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "SecureIIS",
+      "vendor": "BeyondTrust",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "download secureiis personal edition",
+        "eeye.com/secureiis",
+        "secureiis error"
+      ],
+      "status": []
+    },
+    {
+      "name": "SecureSphere",
+      "vendor": "Imperva",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "contact support for additional information"
+      ],
+      "status": []
+    },
+    {
+      "name": "SEnginx",
+      "vendor": "Neusoft",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "senginx-robot-mitigation"
+      ],
+      "status": []
+    },
+    {
+      "name": "ServerDefender VP",
+      "vendor": "Port80 Software",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-Pint",
+          "p80"
+        ]
+      ],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Shadow Daemon",
+      "vendor": "Zecure",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "request forbidden by administrative rules"
+      ],
+      "status": []
+    },
+    {
+      "name": "Shield Security",
+      "vendor": "One Dollar Plugin",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "you were blocked by the shield",
+        "something in the url, form or cookie data wasn't appropriate"
+      ],
+      "status": []
+    },
+    {
+      "name": "SiteGround",
+      "vendor": "SiteGround",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the page you are trying to access is restricted due to a security rule"
+      ],
+      "status": []
+    },
+    {
+      "name": "SiteGuard",
+      "vendor": "JP-Secure",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "powered by siteguard",
+        "the server refuse to browse the page"
+      ],
+      "status": []
+    },
+    {
+      "name": "SiteLock TrueShield",
+      "vendor": "SiteLock",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "sitelock.com",
+        "sitelock is leader in business website security services",
+        "sitelock-site-verification"
+      ],
+      "status": []
+    },
+    {
+      "name": "SonicWall",
+      "vendor": "Dell SonicWALL",
+      "type": "waf",
+      "server": [
+        "SonicWALL"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "this request is blocked by the sonicwall",
+        "web site blocked",
+        "nsa_banner"
+      ],
+      "status": []
+    },
+    {
+      "name": "Sophos UTM Web Protection",
+      "vendor": "Sophos",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "powered by utm web protection"
+      ],
+      "status": []
+    },
+    {
+      "name": "Squarespace",
+      "vendor": "Squarespace",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "brick-50"
+      ],
+      "status": [
+        404
+      ]
+    },
+    {
+      "name": "Squid Proxy IDS",
+      "vendor": "Squid",
+      "type": "waf",
+      "server": [
+        "squid"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "access control configuration prevents your request from being allowed at this time"
+      ],
+      "status": []
+    },
+    {
+      "name": "StackPath",
+      "vendor": "StackPath",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "you performed an action that triggered the service and blocked your request"
+      ],
+      "status": []
+    },
+    {
+      "name": "Stingray",
+      "vendor": "Riverbed / Pulse Secure",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-Mapping"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": [
+        403,
+        500
+      ]
+    },
+    {
+      "name": "Sucuri CloudProxy",
+      "vendor": "Sucuri / GoDaddy",
+      "type": "waf",
+      "server": [
+        "Sucuri",
+        "Cloudproxy"
+      ],
+      "header_names": [
+        "X-Sucuri-ID",
+        "X-Sucuri-Cache"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "access denied - sucuri website firewall",
+        "sucuri.net/privacy-policy",
+        "sucuri inc"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "Synology Cloud WAF",
+      "vendor": "Synology",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "synology inc"
+      ],
+      "status": []
+    },
+    {
+      "name": "Tencent Cloud WAF",
+      "vendor": "Tencent",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "waf.tencent-cloud.com"
+      ],
+      "status": [
+        405
+      ]
+    },
+    {
+      "name": "Teros / Citrix",
+      "vendor": "Citrix",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "st8id="
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "TrafficShield",
+      "vendor": "F5 Networks",
+      "type": "waf",
+      "server": [
+        "F5-TrafficShield"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "ASINFO="
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "TransIP Web Firewall",
+      "vendor": "TransIP",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "X-TransIP-Backend",
+        "X-TransIP-Balancer"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "UCloud UEWaf",
+      "vendor": "UCloud",
+      "type": "waf",
+      "server": [
+        "uewaf"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "/uewaf_deny_pages/",
+        "ucloud.cn"
+      ],
+      "status": []
+    },
+    {
+      "name": "URLMaster SecurityCheck",
+      "vendor": "iFinity/DotNetNuke",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "UrlMaster",
+        "UrlRewriteModule",
+        "SecurityCheck"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": [
+        400
+      ]
+    },
+    {
+      "name": "URLScan",
+      "vendor": "Microsoft",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "rejected-by-urlscan",
+        "module: iis web core"
+      ],
+      "status": []
+    },
+    {
+      "name": "USP Secure Entry Server",
+      "vendor": "United Security Providers",
+      "type": "waf",
+      "server": [
+        "Secure Entry Server"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Varnish (OWASP)",
+      "vendor": "OWASP",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "request rejected by xvarnish-waf"
+      ],
+      "status": [
+        404
+      ]
+    },
+    {
+      "name": "Varnish CacheWall",
+      "vendor": "OWASP/Varnish",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "error 403 naughty, not nice!",
+        "varnish cache server"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "Viettel WAF",
+      "vendor": "Viettel",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "viettel waf",
+        "cloudrity.com.vn"
+      ],
+      "status": []
+    },
+    {
+      "name": "Virusdie",
+      "vendor": "Virusdie",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "cdn.virusdie.ru/splash/firewallstop.png",
+        "virusdie.ru",
+        "fw_block"
+      ],
+      "status": []
+    },
+    {
+      "name": "Wallarm",
+      "vendor": "Wallarm Inc.",
+      "type": "waf",
+      "server": [
+        "nginx-wallarm"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "WatchGuard",
+      "vendor": "WatchGuard",
+      "type": "waf",
+      "server": [
+        "WatchGuard"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "request denied by watchguard firewall",
+        "watchguard technologies"
+      ],
+      "status": []
+    },
+    {
+      "name": "WebARX",
+      "vendor": "WebARX Security",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "this request has been blocked by webarx web application firewall",
+        "/wp-content/plugins/webarx/"
+      ],
+      "status": []
+    },
+    {
+      "name": "WebKnight",
+      "vendor": "AQTRONIX",
+      "type": "waf",
+      "server": [],
+      "header_names": [
+        "WebKnight"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "webknight application firewall alert",
+        "aqtronix webknight"
+      ],
+      "status": [
+        999
+      ]
+    },
+    {
+      "name": "WebLand",
+      "vendor": "WebLand",
+      "type": "waf",
+      "server": [
+        "Apache Protected By WebLand WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "WebRay",
+      "vendor": "WebRay",
+      "type": "waf",
+      "server": [
+        "WebRay-WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "WebSEAL",
+      "vendor": "IBM",
+      "type": "waf",
+      "server": [
+        "WebSEAL"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "this is a webseal error message template file",
+        "webseal server received an invalid http request"
+      ],
+      "status": []
+    },
+    {
+      "name": "WebTotem",
+      "vendor": "WebTotem",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the current request was blocked by webtotem"
+      ],
+      "status": []
+    },
+    {
+      "name": "West263 CDN",
+      "vendor": "West263",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-Cache",
+          "WT263CDN"
+        ]
+      ],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Wordfence",
+      "vendor": "Defiant Inc.",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "wfvt_",
+        "wordfence_verifiedhuman"
+      ],
+      "body": [
+        "generated by wordfence",
+        "a potentially unsafe operation has been detected in your request to this site",
+        "your access to this site has been limited",
+        "this response was generated by wordfence"
+      ],
+      "status": [
+        403,
+        503
+      ]
+    },
+    {
+      "name": "WTS-WAF",
+      "vendor": "WTS",
+      "type": "waf",
+      "server": [
+        "wts"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "wts-waf"
+      ],
+      "status": []
+    },
+    {
+      "name": "XLabs Security WAF",
+      "vendor": "XLabs",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-CDN",
+          "XLabs Security"
+        ]
+      ],
+      "cookies": [],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "Xuanwudun WAF",
+      "vendor": "Xuanwudun",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "admin.dbappwaf.cn"
+      ],
+      "status": []
+    },
+    {
+      "name": "Yunaq Chuangyu",
+      "vendor": "Yunaq",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "365cyd.com",
+        "365cyd.net",
+        "cyd-error-help"
+      ],
+      "status": []
+    },
+    {
+      "name": "Yundun",
+      "vendor": "Yundun",
+      "type": "waf",
+      "server": [
+        "YUNDUN"
+      ],
+      "header_names": [],
+      "header_values": [
+        [
+          "X-Cache",
+          "YUNDUN"
+        ]
+      ],
+      "cookies": [],
+      "body": [
+        "blocked by yundun cloud waf",
+        "yundun.com/yd_http_error/"
+      ],
+      "status": []
+    },
+    {
+      "name": "Yunsuo",
+      "vendor": "Yunsuo",
+      "type": "waf",
+      "server": [],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "yunsuo_session"
+      ],
+      "body": [
+        "yunsuologo"
+      ],
+      "status": []
+    },
+    {
+      "name": "YxLink",
+      "vendor": "Yxlink",
+      "type": "waf",
+      "server": [
+        "Yxlink-WAF"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "yx_ci_session",
+        "yx_language"
+      ],
+      "body": [],
+      "status": []
+    },
+    {
+      "name": "ZenEdge",
+      "vendor": "Oracle / ZenEdge",
+      "type": "waf",
+      "server": [
+        "ZENEDGE"
+      ],
+      "header_names": [
+        "X-Zen-Fury"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "/__zenedge/assets/"
+      ],
+      "status": []
+    },
+    {
+      "name": "Zscaler",
+      "vendor": "Zscaler",
+      "type": "waf",
+      "server": [
+        "ZScaler"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "access denied: accenture policy",
+        "login.zscloud.net",
+        "selected zscaler to protect you from internet threats"
+      ],
+      "status": []
+    },
+    {
+      "name": "Azure Front Door / App Gateway WAF",
+      "vendor": "Microsoft",
+      "type": "waf",
+      "server": [
+        "Microsoft-Azure-Application-Gateway"
+      ],
+      "header_names": [
+        "X-Azure-Ref",
+        "X-MSEdge-Ref"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "the requested content cannot be served"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "Akamai (generic)",
+      "vendor": "Akamai Technologies",
+      "type": "waf",
+      "server": [
+        "AkamaiGHost",
+        "AkamaiNetStorage"
+      ],
+      "header_names": [],
+      "header_values": [],
+      "cookies": [
+        "ak_bmsc",
+        "bm_sz",
+        "_abck",
+        "bm_sv"
+      ],
+      "body": [
+        "reference #",
+        "access denied"
+      ],
+      "status": [
+        403
+      ]
+    },
+    {
+      "name": "Fastly",
+      "vendor": "Fastly Inc.",
+      "type": "waf",
+      "server": [
+        "Fastly"
+      ],
+      "header_names": [
+        "Fastly-Debug-Digest",
+        "X-Served-By"
+      ],
+      "header_values": [],
+      "cookies": [],
+      "body": [
+        "fastly error",
+        "request blocked"
+      ],
+      "status": [
+        403
+      ]
+    }
+  ]
+}
